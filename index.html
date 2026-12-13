@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mariem Logtari · DevOps, Cloud & SRE</title>
+  <meta name="description" content="Portfolio de Mariem Logtari, élève ingénieure DevOps, Cloud & SRE (INSAT) : projets Kubernetes, Terraform, SOC, IA et web.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Mariem Logtari</a>
+      <nav>
+        <a href="#projets">Projets</a>
+        <a href="#experience">Expérience</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">Élève ingénieure · INSAT · Réseaux & Télécommunications, option Cybersécurité</p>
+      <h1>DevOps, Cloud & SRE</h1>
+      <p class="lead">
+        J'aime les infrastructures cloud-native, l'automatisation et la sécurité des systèmes :
+        SRE, Infrastructure as Code, sécurisation de Kubernetes (mTLS, eBPF, identités) et IA au service de l'exploitation.
+      </p>
+      <p class="status">🎯 Je cherche un <strong>PFE de 4 à 6 mois</strong> à partir de <strong>février 2027</strong>.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projets">Voir mes projets</a>
+        <a class="btn" href="https://github.com/meriem52">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/Mariem-Logtari">LinkedIn</a>
+        <a class="btn" href="mailto:mariem.logtari.pro@gmail.com">E-mail</a>
+      </div>
+    </section>
+
+    <section id="projets" class="wrap">
+      <h2>Projets</h2>
+      <div class="filters" role="group" aria-label="Filtrer les projets">
+        <button class="chip active" data-filter="all">Tous</button>
+        <button class="chip" data-filter="cloud">Cloud, DevOps & SRE</button>
+        <button class="chip" data-filter="secu">Cybersécurité & SOC</button>
+        <button class="chip" data-filter="ia">IA & Data</button>
+        <button class="chip" data-filter="web">Web</button>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-cat="cloud secu">
+          <p class="cat">Cloud · SRE · Sécurité</p>
+          <h3>SecureSight</h3>
+          <p>SRE et sécurité d'une application microservices cloud-native (Sock Shop) sur AWS EKS : infrastructure entièrement provisionnée par Terraform, mTLS par service mesh, observabilité complète et détection à l'exécution au niveau du noyau par eBPF.</p>
+          <ul class="tags"><li>AWS EKS</li><li>Terraform</li><li>Kubernetes</li><li>Linkerd</li><li>Tetragon</li><li>Prometheus</li><li>Grafana</li></ul>
+          <a class="link" href="https://github.com/SecureSight-PFA/SecureSight">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="cloud">
+          <p class="cat">Cloud · DevOps</p>
+          <h3>Pipeline CI/CD GitOps sur Kubernetes</h3>
+          <p>Build et push de l'image par GitHub Actions, mise à jour du tag dans le dépôt d'infrastructure, puis déploiement automatique par ArgoCD à partir de manifestes Kustomize.</p>
+          <ul class="tags"><li>GitHub Actions</li><li>ArgoCD</li><li>Kustomize</li><li>Docker</li><li>Kubernetes</li></ul>
+          <a class="link" href="https://github.com/meriem52/CI-CD_k8s">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="secu">
+          <p class="cat">Cybersécurité · SOC</p>
+          <h3>Detection-as-Code SOC</h3>
+          <p>Mini-SOC où les règles de détection sont écrites en code (Sigma), testées en CI, rattachées à MITRE ATT&amp;CK et mesurées par des exercices purple team avec Atomic Red Team.</p>
+          <ul class="tags"><li>Sigma</li><li>Elasticsearch</li><li>Kibana</li><li>Sysmon</li><li>Atomic Red Team</li><li>Python</li></ul>
+          <a class="link" href="https://github.com/meriem52/detection-as-code-soc">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="secu">
+          <p class="cat">Cybersécurité · SOC</p>
+          <h3>Mini-MSSP SOC</h3>
+          <p>SOC managé simulé pour trois clients fictifs : alertes Wazuh enrichies et dédupliquées, gestion de cas avec SLA par client, KPI (MTTD, MTTR, faux positifs), rapports d'incident et tableau de bord.</p>
+          <ul class="tags"><li>Wazuh</li><li>Python</li><li>SQLite</li></ul>
+          <a class="link" href="https://github.com/meriem52/mini-mssp-soc">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="ia">
+          <p class="cat">IA · RAG</p>
+          <h3>PaperLens, chatbot RAG 3GPP</h3>
+          <p>Chatbot qui répond à des questions techniques sur les spécifications 3GPP : recherche hybride BM25 + vecteurs, reranking par Cross-Encoder, citations vérifiées et évaluation du retrieval et du QA.</p>
+          <ul class="tags"><li>Python</li><li>Qdrant</li><li>BM25</li><li>Cross-Encoder</li><li>Streamlit</li></ul>
+          <a class="link" href="https://github.com/meriem52/Chatbot_RAG">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="ia">
+          <p class="cat">IA · Télécoms 6G</p>
+          <h3>Prédiction de faisceau mmWave</h3>
+          <p>Prédire le meilleur faisceau parmi 64 à partir de la caméra et du radar de la station de base (DeepSense 6G). Ma partie : prétraitement radar, CNN radar et fusion caméra-radar.</p>
+          <ul class="tags"><li>PyTorch</li><li>CNN</li><li>Fusion multimodale</li><li>Jupyter</li></ul>
+          <a class="link" href="https://github.com/nerminecheriaa/beam-prediction-deepsense6g">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="ia cloud">
+          <p class="cat">Systèmes distribués · Réseaux</p>
+          <h3>Détection distribuée d'anomalies</h3>
+          <p>Détection d'anomalies de consommation CPU et de bande passante dans un réseau haut débit à l'aide d'agents mobiles.</p>
+          <ul class="tags"><li>Java</li><li>JADE</li><li>Docker</li><li>Monitoring</li></ul>
+          <a class="link" href="https://github.com/meriem52/D-tection-Distribu-e-d-Anomalies-de-Consommation-CPU-et-Bande-Passante">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="web">
+          <p class="cat">Web · Full stack</p>
+          <h3>Plateforme de rendez-vous médicaux</h3>
+          <p>Application full stack avec authentification JWT, RBAC à 3 rôles, notifications par e-mail et API REST documentée avec Swagger.</p>
+          <ul class="tags"><li>Angular</li><li>NestJS</li><li>TypeScript</li><li>MySQL</li></ul>
+          <a class="link" href="https://github.com/BenAmorHanine/medical_appointment_plateform">Voir le dépôt →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap">
+      <h2>Expérience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">Juin à août 2026</div>
+          <div>
+            <h3>Stagiaire ingénieure Cloud/DevOps & IA · Acteek, Tunis</h3>
+            <ul>
+              <li>Infrastructure Terraform modulaire sur OVHcloud (réseau, GPU, stockage, sécurité) pour servir des LLM avec vLLM : modèle 8B sur GPU L40S, environ 50 tokens/s, premier token en moins de 400 ms.</li>
+              <li>Moteur d'appariement GPU en Python qui classe plus de 20 configurations OVHcloud : jusqu'à 30 % d'économie sur le coût d'hébergement estimé.</li>
+              <li>Serveur MCP à 5 outils pour qu'un LLM interroge plus de 30 métriques Prometheus/Grafana en langage naturel (moins de 2 s au p95).</li>
+              <li>Pipeline GitHub Actions en 4 étapes sur chaque pull request, avec alertes Slack.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">Juin à août 2025</div>
+          <div>
+            <h3>Stagiaire ingénieure DevOps · Hydatis, Tunis</h3>
+            <ul>
+              <li>SSO Keycloak fédéré à LDAP/OpenLDAP pour 3 applications internes : 50 comptes synchronisés, 6 rôles RBAC, connexion en moins de 300 ms.</li>
+              <li>Pipelines GitLab CI/CD et Jenkins pour 4 applications conteneurisées.</li>
+              <li>2 environnements reproductibles (dev, staging) avec Terraform et Docker Compose.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">Juin à août 2024</div>
+          <div>
+            <h3>Stagiaire développeuse web · CIMF, Tunis</h3>
+            <ul>
+              <li>Plateforme de gestion des employés : API REST Node.js/Express, front Angular, contrôle d'accès RBAC.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2022 à 2027</div>
+          <div>
+            <h3>Cycle ingénieur · INSAT, Tunis</h3>
+            <ul>
+              <li>Réseaux & Télécommunications, option Cybersécurité (diplôme prévu en 2027).</li>
+              <li>Membre de Securinets (club de cybersécurité de l'INSAT), de l'ACM et de l'IEEE.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="competences" class="wrap">
+      <h2>Compétences</h2>
+      <div class="skills">
+        <div><h3>Cloud & DevOps</h3><p>Docker, Kubernetes, Kustomize, ArgoCD, Terraform, Jenkins, GitLab CI/CD, GitHub Actions, OVHcloud, AWS, Linux</p></div>
+        <div><h3>Observabilité</h3><p>Prometheus, Grafana, Istio (mTLS), eBPF/Tetragon, SonarQube</p></div>
+        <div><h3>Cybersécurité</h3><p>Pare-feu, IDS/IPS, PKI/TLS, Nmap, OWASP ZAP, OWASP Top 10, durcissement Linux, Sigma, Wazuh</p></div>
+        <div><h3>Identité & accès</h3><p>Keycloak, SSO (OIDC/SAML), LDAP/OpenLDAP</p></div>
+        <div><h3>Réseaux</h3><p>TCP/IP, VLAN, OSPF, BGP, DNS, VPN/IPsec, VPC, Wireshark</p></div>
+        <div><h3>IA appliquée</h3><p>LLM sur GPU (vLLM), MCP, RAG, détection d'anomalies (Isolation Forest, scikit-learn)</p></div>
+        <div><h3>Développement</h3><p>Python, Java/Spring Boot, TypeScript (Angular, NestJS), Node.js, API REST, PostgreSQL, MySQL</p></div>
+        <div><h3>Langues</h3><p>Arabe (maternelle), français (courant), anglais (courant), allemand (A1)</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Contact</h2>
+      <p>Une offre de PFE, une question sur un projet ? Écrivez-moi.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:mariem.logtari.pro@gmail.com">mariem.logtari.pro@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/Mariem-Logtari">LinkedIn</a>
+        <a class="btn" href="https://github.com/meriem52">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">© 2026 Mariem Logtari</footer>
+
+  <script>
+    const chips = document.querySelectorAll('.chip');
+    const cards = document.querySelectorAll('.card');
+    chips.forEach(chip => chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.toggle('active', c === chip));
+      const f = chip.dataset.filter;
+      cards.forEach(card => {
+        card.hidden = f !== 'all' && !card.dataset.cat.split(' ').includes(f);
+      });
+    }));
+  </script>
+</body>
+</html>
