@@ -8,6 +8,6 @@
 
 <p align="center"><b>👉 <a href="https://meriem52.github.io/Mariem_logtari/">https://meriem52.github.io/Mariem_logtari/</a></b></p>
 
-Ce dépôt contient le code de mon site portfolio : élève ingénieure DevOps, Cloud & SRE (INSAT), projets Kubernetes, Terraform, SOC, IA et web.
+Ce dépôt contient le code de mon site portfolio : élève ingénieure DevOps, Cloud, MLOps & AIOps (INSAT), projets Kubernetes, Terraform, GitOps, MLOps, IA agentique, SOC et web.
 
 Le site est publié avec GitHub Pages. Les fichiers sont `index.html` (contenu) et `style.css` (mise en forme).
