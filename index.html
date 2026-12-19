@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mariem Logtari · DevOps, Cloud & SRE</title>
-  <meta name="description" content="Portfolio de Mariem Logtari, élève ingénieure DevOps, Cloud & SRE (INSAT) : projets Kubernetes, Terraform, SOC, IA et web.">
+  <title>Mariem Logtari · DevOps, Cloud, MLOps & AIOps</title>
+  <meta name="description" content="Portfolio de Mariem Logtari, élève ingénieure DevOps, Cloud, MLOps & AIOps (INSAT) : projets Kubernetes, Terraform, GitOps, MLOps, IA agentique, SOC et web.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,10 +23,11 @@
   <main id="top">
     <section class="hero wrap">
       <p class="eyebrow">Élève ingénieure · INSAT · Réseaux & Télécommunications, option Cybersécurité</p>
-      <h1>DevOps, Cloud & SRE</h1>
+      <h1>DevOps, Cloud, MLOps & AIOps</h1>
       <p class="lead">
-        J'aime les infrastructures cloud-native, l'automatisation et la sécurité des systèmes :
-        SRE, Infrastructure as Code, sécurisation de Kubernetes (mTLS, eBPF, identités) et IA au service de l'exploitation.
+        Je construis des plateformes cloud-native de bout en bout (Terraform, Kubernetes, GitOps, CI/CD)
+        et je mets en production des systèmes ML et LLM avec la même rigueur : conteneurs, chaîne
+        d'approvisionnement sécurisée, observabilité, évaluation et automatisation validée par un humain.
       </p>
       <p class="status">🎯 Je cherche un <strong>PFE de 4 à 6 mois</strong> à partir de <strong>février 2027</strong>.</p>
       <div class="cta">
@@ -43,11 +44,34 @@
         <button class="chip active" data-filter="all">Tous</button>
         <button class="chip" data-filter="cloud">Cloud, DevOps & SRE</button>
         <button class="chip" data-filter="secu">Cybersécurité & SOC</button>
-        <button class="chip" data-filter="ia">IA & Data</button>
+        <button class="chip" data-filter="ia">IA, MLOps & AIOps</button>
         <button class="chip" data-filter="web">Web</button>
       </div>
 
       <div class="grid">
+        <article class="card" data-cat="cloud">
+          <p class="cat">Cloud · DevOps · GitOps</p>
+          <h3>ShopFlow, plateforme cloud-native</h3>
+          <p>Microservices Go et FastAPI (NATS JetStream, outbox transactionnelle, PostgreSQL) livrés comme en production : modules Terraform (VPC multi-AZ, EKS avec Karpenter, RDS), CI avec OIDC vers AWS, charts Helm validés en CI et livraison GitOps par Argo CD avec promotion automatique des images.</p>
+          <ul class="tags"><li>AWS EKS</li><li>Terraform</li><li>Helm</li><li>Argo CD</li><li>GitHub Actions</li><li>Jenkins</li><li>Go</li></ul>
+          <a class="link" href="https://github.com/meriem52/cloud-native-platform">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="ia cloud">
+          <p class="cat">AIOps · Infrastructure as Code</p>
+          <h3>TerraPilot, IaC agentique</h3>
+          <p>Un agent LangGraph écrit le Terraform à partir d'une demande en langage naturel, lance validate/plan, tflint, Checkov et des politiques en code (Python + Rego), corrige ses erreurs et s'arrête pour une validation humaine liée au hash du plan. Journal d'audit, serveur MCP et suite d'évaluation.</p>
+          <ul class="tags"><li>LangGraph</li><li>Terraform</li><li>OPA/Rego</li><li>MCP</li><li>Python</li></ul>
+          <a class="link" href="https://github.com/meriem52/terrapilot">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="ia cloud">
+          <p class="cat">MLOps · Kubernetes</p>
+          <h3>Génération multimodale de shorts</h3>
+          <p>Projet d'équipe qui transforme des vidéos longues en shorts. Ma partie : le déploiement. Image Docker durcie, chart Helm (HPA, PDB), Argo CD + Terraform, release multi-arch sur GHCR avec SBOM, provenance SLSA, scan Trivy, signature Cosign, et métriques Prometheus/Grafana.</p>
+          <ul class="tags"><li>Docker</li><li>Helm</li><li>Argo CD</li><li>Terraform</li><li>Cosign</li><li>Prometheus</li></ul>
+          <a class="link" href="https://github.com/meriem52/multimodal-short-formats-generation">Voir le dépôt →</a>
+        </article>
         <article class="card" data-cat="cloud secu">
           <p class="cat">Cloud · SRE · Sécurité</p>
           <h3>SecureSight</h3>
@@ -102,6 +126,22 @@
           <p>Détection d'anomalies de consommation CPU et de bande passante dans un réseau haut débit à l'aide d'agents mobiles.</p>
           <ul class="tags"><li>Java</li><li>JADE</li><li>Docker</li><li>Monitoring</li></ul>
           <a class="link" href="https://github.com/meriem52/D-tection-Distribu-e-d-Anomalies-de-Consommation-CPU-et-Bande-Passante">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="ia">
+          <p class="cat">IA · Vision</p>
+          <h3>Analyse de retours manuscrits</h3>
+          <p>Pipeline Gemini Vision qui transcrit des formulaires manuscrits, extrait les attentes des étudiants et les classe par catégorie et par sentiment, en mode document unique ou par lot.</p>
+          <ul class="tags"><li>Gemini Vision</li><li>Python</li><li>LLM</li></ul>
+          <a class="link" href="https://github.com/meriem52/handwritten-feedback-ai">Voir le dépôt →</a>
+        </article>
+
+        <article class="card" data-cat="web">
+          <p class="cat">Mobile · Full stack · IoT</p>
+          <h3>SiteSense</h3>
+          <p>Suivi de l'énergie et du confort des salles d'un bâtiment : API Node.js + PostgreSQL alimentée par des capteurs simulés, application Expo avec vue 3D Three.js de chaque salle, tests Jest en CI.</p>
+          <ul class="tags"><li>React Native</li><li>Three.js</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li></ul>
+          <a class="link" href="https://github.com/meriem52/sitesense">Voir le dépôt →</a>
         </article>
 
         <article class="card" data-cat="web">
@@ -170,7 +210,7 @@
         <div><h3>Cybersécurité</h3><p>Pare-feu, IDS/IPS, PKI/TLS, Nmap, OWASP ZAP, OWASP Top 10, durcissement Linux, Sigma, Wazuh</p></div>
         <div><h3>Identité & accès</h3><p>Keycloak, SSO (OIDC/SAML), LDAP/OpenLDAP</p></div>
         <div><h3>Réseaux</h3><p>TCP/IP, VLAN, OSPF, BGP, DNS, VPN/IPsec, VPC, Wireshark</p></div>
-        <div><h3>IA appliquée</h3><p>LLM sur GPU (vLLM), MCP, RAG, détection d'anomalies (Isolation Forest, scikit-learn)</p></div>
+        <div><h3>MLOps & AIOps</h3><p>Agents LLM (LangGraph), serveurs MCP, RAG (Qdrant, BM25), évaluation de LLM, LLM sur GPU (vLLM), détection d'anomalies (Isolation Forest, scikit-learn)</p></div>
         <div><h3>Développement</h3><p>Python, Java/Spring Boot, TypeScript (Angular, NestJS), Node.js, API REST, PostgreSQL, MySQL</p></div>
         <div><h3>Langues</h3><p>Arabe (maternelle), français (courant), anglais (courant), allemand (A1)</p></div>
       </div>
