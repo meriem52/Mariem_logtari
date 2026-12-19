@@ -5,51 +5,125 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mariem Logtari · DevOps, Cloud, MLOps & AIOps</title>
   <meta name="description" content="Portfolio de Mariem Logtari, élève ingénieure DevOps, Cloud, MLOps & AIOps (INSAT) : projets Kubernetes, Terraform, GitOps, MLOps, IA agentique, SOC et web.">
+  <meta name="theme-color" content="#0b1f4b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top">Mariem Logtari</a>
-      <nav>
-        <a href="#projets">Projets</a>
-        <a href="#experience">Expérience</a>
-        <a href="#competences">Compétences</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
+    <a class="brand" href="#top">Mariem Logtari</a>
+    <nav>
+      <a href="#projets">Projets</a>
+      <a href="#experience">Expérience</a>
+      <a href="#competences">Compétences</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
   </header>
 
   <main id="top">
-    <section class="hero wrap">
-      <p class="eyebrow">Élève ingénieure · INSAT · Réseaux & Télécommunications, option Cybersécurité</p>
-      <h1>DevOps, Cloud, MLOps & AIOps</h1>
-      <p class="lead">
-        Je construis des plateformes cloud-native de bout en bout (Terraform, Kubernetes, GitOps, CI/CD)
-        et je mets en production des systèmes ML et LLM avec la même rigueur : conteneurs, chaîne
-        d'approvisionnement sécurisée, observabilité, évaluation et automatisation validée par un humain.
-      </p>
-      <p class="status">🎯 Je cherche un <strong>PFE de 4 à 6 mois</strong> à partir de <strong>février 2027</strong>.</p>
-      <div class="cta">
-        <a class="btn primary" href="#projets">Voir mes projets</a>
-        <a class="btn" href="https://github.com/meriem52">GitHub</a>
-        <a class="btn" href="https://linkedin.com/in/Mariem-Logtari">LinkedIn</a>
-        <a class="btn" href="mailto:mariem.logtari.pro@gmail.com">E-mail</a>
+    <section class="hero band">
+      <div class="hero-text">
+        <p class="eyebrow">Élève ingénieure · INSAT · Réseaux & Télécoms, option Cybersécurité</p>
+        <h1>DevOps, Cloud, MLOps & AIOps</h1>
+        <p class="lead">
+          Je construis des plateformes cloud-native de bout en bout (Terraform, Kubernetes, GitOps, CI/CD)
+          et je mets en production des systèmes ML et LLM avec la même rigueur : conteneurs, chaîne
+          d'approvisionnement sécurisée, observabilité, évaluation et automatisation validée par un humain.
+        </p>
+        <p class="status"><span class="dot"></span><span>Je cherche un <strong>PFE de 4 à 6 mois</strong> à partir de <strong>février 2027</strong>.</span></p>
+        <div class="cta">
+          <a class="btn primary" href="#projets">Voir mes projets</a>
+          <a class="btn" href="mailto:mariem.logtari.pro@gmail.com">Me contacter</a>
+          <a class="btn ghost" href="https://github.com/meriem52">GitHub</a>
+          <a class="btn ghost" href="https://linkedin.com/in/Mariem-Logtari">LinkedIn</a>
+        </div>
       </div>
+
+      <figure class="hero-art" aria-label="Schéma : un commit passe par la CI, est signé, puis déployé par Argo CD sur Kubernetes au-dessus d'AWS, avec monitoring et agent IA">
+        <svg viewBox="0 0 560 500" role="img">
+          <defs>
+            <linearGradient id="g-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4f8b"/><stop offset="1" stop-color="#e0115f"/></linearGradient>
+            <linearGradient id="g-mid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d6bff"/><stop offset="1" stop-color="#2346c8"/></linearGradient>
+            <linearGradient id="g-low" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d3a7a"/><stop offset="1" stop-color="#142b5e"/></linearGradient>
+            <linearGradient id="g-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eefb"/></linearGradient>
+          </defs>
+
+          <!-- ground shadow -->
+          <ellipse cx="300" cy="452" rx="210" ry="26" fill="#050f2a" opacity=".55"/>
+
+          <!-- bottom slab: AWS / Terraform -->
+          <path d="M300 330 L500 395 L300 460 L100 395 Z" fill="url(#g-low)"/>
+          <path d="M100 395 L300 460 L300 478 L100 413 Z" fill="#0d1f47"/>
+          <path d="M300 460 L500 395 L500 413 L300 478 Z" fill="#0a1838"/>
+          <path d="M100 395 L300 330 L500 395" fill="none" stroke="#5e7fd6" stroke-width="1.5" opacity=".7"/>
+          <text x="300" y="402" class="slab">AWS · Terraform</text>
+
+          <!-- middle slab: Kubernetes -->
+          <path d="M300 235 L500 300 L300 365 L100 300 Z" fill="url(#g-mid)"/>
+          <path d="M100 300 L300 365 L300 383 L100 318 Z" fill="#1c3aa6"/>
+          <path d="M300 365 L500 300 L500 318 L300 383 Z" fill="#162f88"/>
+          <path d="M100 300 L300 235 L500 300" fill="none" stroke="#9db4ff" stroke-width="1.5"/>
+          <g class="pods">
+            <g transform="translate(225 285)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(270 300)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(315 285)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(360 300)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(300 320)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ff4f8b"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c40d52"/></g>
+          </g>
+          <text x="100" y="258" class="tag-l">Kubernetes · Argo CD</text>
+
+          <!-- top slab: AI models & agents -->
+          <path d="M300 140 L440 185 L300 230 L160 185 Z" fill="url(#g-top)"/>
+          <path d="M160 185 L300 230 L300 246 L160 201 Z" fill="#b30c4c"/>
+          <path d="M300 230 L440 185 L440 201 L300 246 Z" fill="#930a3f"/>
+          <path d="M160 185 L300 140 L440 185" fill="none" stroke="#ffc2d6" stroke-width="1.5"/>
+          <circle cx="262" cy="185" r="7" fill="#fff"/><circle cx="300" cy="172" r="7" fill="#fff"/><circle cx="338" cy="185" r="7" fill="#fff"/><circle cx="300" cy="198" r="7" fill="#fff"/>
+          <path d="M262 185 L300 172 L338 185 L300 198 Z M262 185 L338 185 M300 172 L300 198" stroke="#fff" stroke-width="2" fill="none" opacity=".8"/>
+          <text x="300" y="128" class="slab top">Modèles & agents IA</text>
+
+          <!-- pipeline from left -->
+          <path d="M28 70 H120 Q140 70 150 82 L214 160" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 12" opacity=".85"/>
+          <g class="station"><circle cx="28" cy="70" r="9" fill="#0b1f4b" stroke="#fff" stroke-width="3"/><text x="28" y="46">git push</text></g>
+          <g class="station"><circle cx="82" cy="70" r="9" fill="#0b1f4b" stroke="#fff" stroke-width="3"/><text x="82" y="100">CI · scan</text></g>
+          <g class="station"><circle cx="138" cy="72" r="9" fill="#e0115f" stroke="#fff" stroke-width="3"/><text x="146" y="46">signé</text></g>
+
+          <!-- monitoring panel -->
+          <g transform="translate(400 40)">
+            <rect x="4" y="6" width="148" height="92" rx="10" fill="#050f2a" opacity=".5"/>
+            <rect width="148" height="92" rx="10" fill="url(#g-panel)"/>
+            <text x="14" y="24" class="panel-t">p95 latence</text>
+            <path d="M14 70 L34 62 L52 66 L72 48 L90 54 L108 36 L134 40" fill="none" stroke="#2346c8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M14 70 L34 62 L52 66 L72 48 L90 54 L108 36 L134 40 L134 80 L14 80 Z" fill="#2346c8" opacity=".12"/>
+            <circle cx="108" cy="36" r="5" fill="#e0115f"/>
+          </g>
+          <path d="M455 132 L440 168" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 6" opacity=".6"/>
+        </svg>
+      </figure>
     </section>
 
-    <section id="projets" class="wrap">
-      <h2>Projets</h2>
-      <div class="filters" role="group" aria-label="Filtrer les projets">
-        <button class="chip active" data-filter="all">Tous</button>
-        <button class="chip" data-filter="cloud">Cloud, DevOps & SRE</button>
-        <button class="chip" data-filter="secu">Cybersécurité & SOC</button>
-        <button class="chip" data-filter="ia">IA, MLOps & AIOps</button>
-        <button class="chip" data-filter="web">Web</button>
+    <section class="figures band" aria-label="Chiffres clés">
+      <div><b>~50 tok/s</b><span>LLM 8B servi avec vLLM sur GPU L40S (stage Acteek)</span></div>
+      <div><b>−30 %</b><span>de coût d'hébergement GPU estimé grâce à mon moteur d'appariement</span></div>
+      <div><b>35+</b><span>incréments livrés sur ShopFlow : Terraform, EKS, Argo CD, Jenkins</span></div>
+      <div><b>13/13</b><span>cas d'évaluation valides après auto-correction dans TerraPilot</span></div>
+    </section>
+
+    <section id="projets" class="band projects">
+      <div class="head">
+        <h2>Projets</h2>
+        <div class="filters" role="group" aria-label="Filtrer les projets">
+          <button class="chip active" data-filter="all">Tous</button>
+          <button class="chip" data-filter="cloud">Cloud, DevOps & SRE</button>
+          <button class="chip" data-filter="ia">IA, MLOps & AIOps</button>
+          <button class="chip" data-filter="secu">Cybersécurité & SOC</button>
+          <button class="chip" data-filter="web">Web</button>
+        </div>
       </div>
 
       <div class="grid">
-        <article class="card" data-cat="cloud">
+        <article class="card feature" data-cat="cloud">
           <p class="cat">Cloud · DevOps · GitOps</p>
           <h3>ShopFlow, plateforme cloud-native</h3>
           <p>Microservices Go et FastAPI (NATS JetStream, outbox transactionnelle, PostgreSQL) livrés comme en production : modules Terraform (VPC multi-AZ, EKS avec Karpenter, RDS), CI avec OIDC vers AWS, charts Helm validés en CI et livraison GitOps par Argo CD avec promotion automatique des images.</p>
@@ -57,7 +131,7 @@
           <a class="link" href="https://github.com/meriem52/cloud-native-platform">Voir le dépôt →</a>
         </article>
 
-        <article class="card" data-cat="ia cloud">
+        <article class="card feature" data-cat="ia cloud">
           <p class="cat">AIOps · Infrastructure as Code</p>
           <h3>TerraPilot, IaC agentique</h3>
           <p>Un agent LangGraph écrit le Terraform à partir d'une demande en langage naturel, lance validate/plan, tflint, Checkov et des politiques en code (Python + Rego), corrige ses erreurs et s'arrête pour une validation humaine liée au hash du plan. Journal d'audit, serveur MCP et suite d'évaluation.</p>
@@ -65,13 +139,14 @@
           <a class="link" href="https://github.com/meriem52/terrapilot">Voir le dépôt →</a>
         </article>
 
-        <article class="card" data-cat="ia cloud">
+        <article class="card feature" data-cat="ia cloud">
           <p class="cat">MLOps · Kubernetes</p>
           <h3>Génération multimodale de shorts</h3>
           <p>Projet d'équipe qui transforme des vidéos longues en shorts. Ma partie : le déploiement. Image Docker durcie, chart Helm (HPA, PDB), Argo CD + Terraform, release multi-arch sur GHCR avec SBOM, provenance SLSA, scan Trivy, signature Cosign, et métriques Prometheus/Grafana.</p>
           <ul class="tags"><li>Docker</li><li>Helm</li><li>Argo CD</li><li>Terraform</li><li>Cosign</li><li>Prometheus</li></ul>
           <a class="link" href="https://github.com/meriem52/multimodal-short-formats-generation">Voir le dépôt →</a>
         </article>
+
         <article class="card" data-cat="cloud secu">
           <p class="cat">Cloud · SRE · Sécurité</p>
           <h3>SecureSight</h3>
@@ -80,12 +155,12 @@
           <a class="link" href="https://github.com/SecureSight-PFA/SecureSight">Voir le dépôt →</a>
         </article>
 
-        <article class="card" data-cat="cloud">
-          <p class="cat">Cloud · DevOps</p>
-          <h3>Pipeline CI/CD GitOps sur Kubernetes</h3>
-          <p>Build et push de l'image par GitHub Actions, mise à jour du tag dans le dépôt d'infrastructure, puis déploiement automatique par ArgoCD à partir de manifestes Kustomize.</p>
-          <ul class="tags"><li>GitHub Actions</li><li>ArgoCD</li><li>Kustomize</li><li>Docker</li><li>Kubernetes</li></ul>
-          <a class="link" href="https://github.com/meriem52/CI-CD_k8s">Voir le dépôt →</a>
+        <article class="card" data-cat="ia">
+          <p class="cat">IA · RAG</p>
+          <h3>PaperLens, chatbot RAG 3GPP</h3>
+          <p>Chatbot qui répond à des questions techniques sur les spécifications 3GPP : recherche hybride BM25 + vecteurs, reranking par Cross-Encoder, citations vérifiées et évaluation du retrieval et du QA.</p>
+          <ul class="tags"><li>Python</li><li>Qdrant</li><li>BM25</li><li>Cross-Encoder</li><li>Streamlit</li></ul>
+          <a class="link" href="https://github.com/meriem52/Chatbot_RAG">Voir le dépôt →</a>
         </article>
 
         <article class="card" data-cat="secu">
@@ -104,12 +179,12 @@
           <a class="link" href="https://github.com/meriem52/mini-mssp-soc">Voir le dépôt →</a>
         </article>
 
-        <article class="card" data-cat="ia">
-          <p class="cat">IA · RAG</p>
-          <h3>PaperLens, chatbot RAG 3GPP</h3>
-          <p>Chatbot qui répond à des questions techniques sur les spécifications 3GPP : recherche hybride BM25 + vecteurs, reranking par Cross-Encoder, citations vérifiées et évaluation du retrieval et du QA.</p>
-          <ul class="tags"><li>Python</li><li>Qdrant</li><li>BM25</li><li>Cross-Encoder</li><li>Streamlit</li></ul>
-          <a class="link" href="https://github.com/meriem52/Chatbot_RAG">Voir le dépôt →</a>
+        <article class="card" data-cat="cloud">
+          <p class="cat">Cloud · DevOps</p>
+          <h3>Pipeline CI/CD GitOps sur Kubernetes</h3>
+          <p>Build et push de l'image par GitHub Actions, mise à jour du tag dans le dépôt d'infrastructure, puis déploiement automatique par ArgoCD à partir de manifestes Kustomize.</p>
+          <ul class="tags"><li>GitHub Actions</li><li>ArgoCD</li><li>Kustomize</li><li>Docker</li><li>Kubernetes</li></ul>
+          <a class="link" href="https://github.com/meriem52/CI-CD_k8s">Voir le dépôt →</a>
         </article>
 
         <article class="card" data-cat="ia">
@@ -154,7 +229,7 @@
       </div>
     </section>
 
-    <section id="experience" class="wrap">
+    <section id="experience" class="band experience">
       <h2>Expérience</h2>
       <ol class="timeline">
         <li>
@@ -202,23 +277,23 @@
       </ol>
     </section>
 
-    <section id="competences" class="wrap">
+    <section id="competences" class="band skills-band">
       <h2>Compétences</h2>
       <div class="skills">
         <div><h3>Cloud & DevOps</h3><p>Docker, Kubernetes, Kustomize, ArgoCD, Terraform, Jenkins, GitLab CI/CD, GitHub Actions, OVHcloud, AWS, Linux</p></div>
+        <div class="hot"><h3>MLOps & AIOps</h3><p>Agents LLM (LangGraph), serveurs MCP, RAG (Qdrant, BM25), évaluation de LLM, LLM sur GPU (vLLM), détection d'anomalies (Isolation Forest, scikit-learn)</p></div>
         <div><h3>Observabilité</h3><p>Prometheus, Grafana, Istio (mTLS), eBPF/Tetragon, SonarQube</p></div>
         <div><h3>Cybersécurité</h3><p>Pare-feu, IDS/IPS, PKI/TLS, Nmap, OWASP ZAP, OWASP Top 10, durcissement Linux, Sigma, Wazuh</p></div>
         <div><h3>Identité & accès</h3><p>Keycloak, SSO (OIDC/SAML), LDAP/OpenLDAP</p></div>
         <div><h3>Réseaux</h3><p>TCP/IP, VLAN, OSPF, BGP, DNS, VPN/IPsec, VPC, Wireshark</p></div>
-        <div><h3>MLOps & AIOps</h3><p>Agents LLM (LangGraph), serveurs MCP, RAG (Qdrant, BM25), évaluation de LLM, LLM sur GPU (vLLM), détection d'anomalies (Isolation Forest, scikit-learn)</p></div>
         <div><h3>Développement</h3><p>Python, Java/Spring Boot, TypeScript (Angular, NestJS), Node.js, API REST, PostgreSQL, MySQL</p></div>
         <div><h3>Langues</h3><p>Arabe (maternelle), français (courant), anglais (courant), allemand (A1)</p></div>
       </div>
     </section>
 
-    <section id="contact" class="wrap contact">
-      <h2>Contact</h2>
-      <p>Une offre de PFE, une question sur un projet ? Écrivez-moi.</p>
+    <section id="contact" class="band contact">
+      <h2>Un PFE en DevOps, Cloud ou MLOps ?</h2>
+      <p>Disponible à partir de février 2027 pour 4 à 6 mois. Une offre ou une question sur un projet : écrivez-moi.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:mariem.logtari.pro@gmail.com">mariem.logtari.pro@gmail.com</a>
         <a class="btn" href="https://linkedin.com/in/Mariem-Logtari">LinkedIn</a>
@@ -227,9 +302,10 @@
     </section>
   </main>
 
-  <footer class="wrap foot">© 2026 Mariem Logtari</footer>
+  <footer class="foot">© 2026 Mariem Logtari</footer>
 
   <script>
+  {
     const chips = document.querySelectorAll('.chip');
     const cards = document.querySelectorAll('.card');
     chips.forEach(chip => chip.addEventListener('click', () => {
@@ -239,6 +315,7 @@
         card.hidden = f !== 'all' && !card.dataset.cat.split(' ').includes(f);
       });
     }));
+  }
   </script>
 </body>
 </html>
